@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Development tools
+.agents/
+.codex/
+
+# Local configuration
+pyXRF.ini
+
+# Temporary files
+*.log
+*.tmp
+*~
+
+# Experimental datasets and templates
+/Quantitative/
+/Templates/

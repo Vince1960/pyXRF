@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pyXRF: Python-based software for X-ray fluorescence spectroscopy"
+type: software
+authors:
+  - family-names: Palleschi
+    given-names: Vincenzo
+    affiliation: "ICCOM-CNR, Pisa, Italy"
+version: 1.0.0
+repository-code: "https://github.com/Vince1960/pyXRF"
+license-url: "https://github.com/Vince1960/pyXRF/blob/main/LICENSE"
+keywords:
+  - X-ray fluorescence
+  - XRF
+  - Spectroscopy
+  - Fundamental Parameters
+  - Quantitative analysis
+  - Cultural heritage
+  - Python
